@@ -1,6 +1,11 @@
 cmake_minimum_required(VERSION 3.24)
 
-project(ci-template VERSION 1.0.0 LANGUAGES CXX)
+project(cpp-template 
+        VERSION 2025.09.17
+        DESCRIPTION "A C++ template project"
+        # SPDX_LICENSE "MIT". # requires cmake >= 4.3
+        HOMEPAGE_URL "https://github.com/simogasp/cpp_template"
+        LANGUAGES CXX)
 
 option(BUILD_TESTS "Build tests" ON)
 option(ENABLE_WARNINGS_AS_ERRORS "Enable compiler warnings as errors" ON)

@@ -1,6 +1,6 @@
-# ci_template
+# C++ project template
 
-[![CI-Build-with-vcpkg](https://github.com/simogasp/ci_template/actions/workflows/build_ci_with_vcpkg.yml/badge.svg)](https://github.com/simogasp/ci_template/actions/workflows/build_ci_with_vcpkg.yml) [![CI-Build-linux-and-macos](https://github.com/simogasp/ci_template/actions/workflows/build_ci_linux_and_macos.yml/badge.svg)](https://github.com/simogasp/ci_template/actions/workflows/build_ci_linux_and_macos.yml) [![CodeQL](https://github.com/simogasp/ci_template/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/simogasp/ci_template/actions/workflows/github-code-scanning/codeql)
+[![CI-Build-with-vcpkg](https://github.com/simogasp/ci_template/actions/workflows/build_ci_with_vcpkg.yml/badge.svg)](https://github.com/simogasp/cpp_template/actions/workflows/build_ci_with_vcpkg.yml) [![CI-Build-linux-and-macos](https://github.com/simogasp/cpp_template/actions/workflows/build_ci_linux_and_macos.yml/badge.svg)](https://github.com/simogasp/cpp_template/actions/workflows/build_ci_linux_and_macos.yml) [![CodeQL](https://github.com/simogasp/cpp_template/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/simogasp/cpp_template/actions/workflows/github-code-scanning/codeql)
 
 A ready-to-use C++ project template with CMake presets, vcpkg dependency management, and GitHub Actions CI already configured.
 
@@ -49,6 +49,8 @@ project(your-project-name VERSION 1.0.0 LANGUAGES CXX)
 
 Update the `project()` name and version to match your project.
 
+If you change the C++ standard, change it accordingly in [.clang-format](.clang-format) and [.clang-tidy](.clang-tidy).
+
 ### `src/main.cpp`
 
 Replace the placeholder `main.cpp` with your application's entry point.
@@ -70,4 +72,4 @@ Two workflows are provided, covering different dependency strategies:
 | `build_ci_linux_and_macos.yml` | Update the `packages` / `tools` lists if your project needs additional system libraries not covered by vcpkg |
 | `build_ci_with_vcpkg.yml` | No changes needed unless you require extra system dependencies |
 
-a template for the ci for c/c++ using vcpkg to build the dependencies and cache
+If you are reusing this README.md, change the CI badges.
